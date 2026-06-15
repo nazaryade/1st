@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Сайт-визитка фронтенд-разработчика: проекты, навыки, опыт и контакты."
+    />
+    <title>Frontend Developer — Портфолио</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#home" aria-label="На главную">FD</a>
+      <nav class="navigation" aria-label="Основная навигация">
+        <a href="#about">Обо мне</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <button class="theme-toggle" type="button" aria-label="Переключить тему">
+        <span>☀️</span>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero__content">
+          <p class="eyebrow">Frontend Developer • React • UI Engineering</p>
+          <h1>Привет! Я создаю быстрые, адаптивные и понятные веб-интерфейсы.</h1>
+          <p class="hero__text">
+            Этот сайт-визитка можно использовать как основу портфолио: замените имя,
+            проекты и контакты на свои данные — и отправляйте работодателю.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#projects">Посмотреть проекты</a>
+            <a class="button button--ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+        <aside class="profile-card" aria-label="Краткая информация">
+          <div class="avatar">👨‍💻</div>
+          <h2>Ваше Имя</h2>
+          <p>Junior / Middle Frontend Developer</p>
+          <ul>
+            <li>📍 Готов к удалённой работе</li>
+            <li>⚡ React, TypeScript, CSS</li>
+            <li>🎯 Фокус на UX и производительность</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="section two-column" id="about">
+        <div>
+          <p class="eyebrow">Обо мне</p>
+          <h2>Разрабатываю интерфейсы, которые удобно использовать и легко поддерживать.</h2>
+        </div>
+        <div class="section-text">
+          <p>
+            Я фронтенд-разработчик, который превращает макеты и идеи в аккуратные
+            пользовательские сценарии. Умею работать с компонентным подходом,
+            адаптивной вёрсткой, состоянием приложения и базовой оптимизацией.
+          </p>
+          <p>
+            В работе ценю чистый код, понятную структуру проекта, доступность и
+            внимательное отношение к деталям интерфейса.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading">
+          <p class="eyebrow">Навыки</p>
+          <h2>Стек, который помогает решать задачи бизнеса</h2>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card">
+            <h3>HTML & CSS</h3>
+            <p>Семантическая разметка, Flexbox, Grid, адаптивность, анимации.</p>
+          </article>
+          <article class="skill-card">
+            <h3>JavaScript</h3>
+            <p>ES6+, работа с DOM, API, асинхронность, модульная структура.</p>
+          </article>
+          <article class="skill-card">
+            <h3>React</h3>
+            <p>Компоненты, hooks, props/state, роутинг, работа с формами.</p>
+          </article>
+          <article class="skill-card">
+            <h3>Инструменты</h3>
+            <p>Git, npm, Vite, Figma, DevTools, базовое тестирование.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <p class="eyebrow">Проекты</p>
+          <h2>Примеры работ для портфолио</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-card__image gradient-one"></div>
+            <div class="project-card__content">
+              <h3>Task Manager</h3>
+              <p>Приложение для задач с фильтрами, локальным хранением и адаптивным UI.</p>
+              <span>React • TypeScript • CSS Modules</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__image gradient-two"></div>
+            <div class="project-card__content">
+              <h3>Landing Page</h3>
+              <p>Маркетинговый лендинг с анимациями, формой заявки и SEO-разметкой.</p>
+              <span>HTML • CSS • JavaScript</span>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-card__image gradient-three"></div>
+            <div class="project-card__content">
+              <h3>Weather App</h3>
+              <p>Прогноз погоды с запросами к API, состояниями загрузки и ошибками.</p>
+              <span>React • REST API • Vite</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contacts">
+        <div>
+          <p class="eyebrow">Контакты</p>
+          <h2>Готов обсудить стажировку, вакансию или проект.</h2>
+        </div>
+        <div class="contact-card">
+          <a href="mailto:you@example.com">you@example.com</a>
+          <a href="https://github.com/your-profile">github.com/your-profile</a>
+          <a href="https://t.me/your_username">@your_username</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Ваше Имя. Сделано с вниманием к деталям.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
